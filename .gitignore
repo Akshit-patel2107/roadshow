@@ -1,0 +1,25 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local-first ROADSHADOW data, private videos, SQLite databases, and backups (NEVER commit)
+ROADSHADOW_DATA/
+uploads/
+test_assets/*.mp4
+test_assets/public_real/
+ROADSHADOW_FINAL_AUDIT/SAMPLE_ANNOTATED_VIDEOS/
+cv_worker/jobs_data/
+cv_worker/.venv/
+cv_worker/__pycache__/
+cv_worker/.ultralytics/
+cv_worker/*.pt
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+roadshadow-storage.config.json
